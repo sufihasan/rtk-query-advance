@@ -1,0 +1,148 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Ariana Rahman",
+      "email": "ariana.rahman@example.com",
+      "age": 24,
+      "gender": "female",
+      "city": "Dhaka",
+      "isActive": true
+    },
+    {
+      "id": "2",
+      "name": "Nafis Ahmed",
+      "email": "nafis.ahmed@example.com",
+      "age": 29,
+      "gender": "male",
+      "city": "Chittagong",
+      "isActive": false
+    },
+    {
+      "id": "3",
+      "name": "Sadia Hossain",
+      "email": "sadia.hossain@example.com",
+      "age": 22,
+      "gender": "female",
+      "city": "Sylhet",
+      "isActive": true
+    },
+    {
+      "id": "4",
+      "name": "Farhan Islam",
+      "email": "farhan.islam@example.com",
+      "age": 31,
+      "gender": "male",
+      "city": "Khulna",
+      "isActive": true
+    },
+    {
+      "id": "5",
+      "name": "Mehnaz Karim",
+      "email": "mehnaz.karim@example.com",
+      "age": 27,
+      "gender": "female",
+      "city": "Rajshahi",
+      "isActive": false
+    },
+    {
+      "id": "6",
+      "name": "Rafi Chowdhury",
+      "email": "rafi.chowdhury@example.com",
+      "age": 25,
+      "gender": "male",
+      "city": "Comilla",
+      "isActive": true
+    },
+    {
+      "id": "7",
+      "name": "Sumaiya Akter",
+      "email": "sumaiya.akter@example.com",
+      "age": 23,
+      "gender": "female",
+      "city": "Barishal",
+      "isActive": true
+    },
+    {
+      "id": "8",
+      "name": "Tahmid Hasan",
+      "email": "tahmid.hasan@example.com",
+      "age": 30,
+      "gender": "male",
+      "city": "Rangpur",
+      "isActive": false
+    },
+    {
+      "id": "9",
+      "name": "Lamia Noor",
+      "email": "lamia.noor@example.com",
+      "age": 28,
+      "gender": "female",
+      "city": "Gazipur",
+      "isActive": true
+    },
+    {
+      "id": "10",
+      "name": "Ashiqur Rahman",
+      "email": "ashiqur.rahman@example.com",
+      "age": 26,
+      "gender": "male",
+      "city": "Narayanganj",
+      "isActive": false
+    },
+    {
+      "id": "c48a",
+      "name": "Md Hasan Sarder",
+      "email": "hasan6nh@gmail.com",
+      "age": "27",
+      "gender": "male",
+      "city": "Barisal",
+      "isActive": false
+    },
+    {
+      "id": "4c8e",
+      "name": "Md Hasan Sarder",
+      "email": "hasan6nh@gmail.com",
+      "age": "27",
+      "gender": "male",
+      "city": "Barisal",
+      "isActive": false
+    },
+    {
+      "id": "735a",
+      "name": "Md Hasan Sarder",
+      "email": "hasan6nh@gmail.com",
+      "age": "27",
+      "gender": "male",
+      "city": "Barisal",
+      "isActive": false
+    },
+    {
+      "id": "a050",
+      "name": "Md Hasan Sarder",
+      "email": "hasan6nh@gmail.com",
+      "age": "27",
+      "gender": "male",
+      "city": "Barisal",
+      "isActive": false
+    },
+    {
+      "id": "d17b",
+      "name": "kamal",
+      "email": "kamal123@gmail.com",
+      "age": "27",
+      "gender": "male",
+      "city": "dhaka",
+      "isActive": false
+    },
+    {
+      "id": "6717",
+      "name": "ulala",
+      "email": "ulala@gmail.com",
+      "age": "56",
+      "gender": "male",
+      "city": "Uganda",
+      "isActive": false
+    }
+  ]
+}
