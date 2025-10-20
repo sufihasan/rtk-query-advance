@@ -1,13 +1,21 @@
 import React from 'react';
-import { useGetUsersQuery } from '../redux/features/users/userApi';
+import { useDeleteUserMutation, useGetUsersQuery } from '../redux/features/users/userApi';
 
 const Users = () => {
     const { data: users = [], error, isLoading } = useGetUsersQuery();
     console.log(users);
+    const [deleteUser] = useDeleteUserMutation();
 
     if (isLoading) return <div>Loading...</div>
 
-
+    const handledeleteUser = async (id) => {
+        try {
+            await deleteUser(id);
+            alert('user delete successfully');
+        } catch (error) {
+            console.log('Error when deleting user', error);
+        }
+    }
 
     return (
         <div className='grid grid-cols-1 md:grid-cols-4 gap-2'>
@@ -20,7 +28,7 @@ const Users = () => {
                         <h2>City: {user.city}</h2>
                         <div className='flex justify-between my-2'>
                             <button className='bg-green-500 px-2 py-1 rounded text-white cursor-pointer'>Update</button>
-                            <button className='bg-red-500 px-2 py-1 rounded text-white cursor-pointer'>Delete</button>
+                            <button onClick={() => handledeleteUser(user.id)} className='bg-red-500 px-2 py-1 rounded text-white cursor-pointer'>Delete</button>
                         </div>
                     </div>
                 ))

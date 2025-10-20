@@ -22,8 +22,18 @@ export const userApi = createApi({
                 body: data
             }),
             invalidatesTags: ['Users'] // step 3 invalid tag
+        }),
+
+        // delete user from api
+        deleteUser: builder.mutation({
+            query: (id) => ({
+                url: `/users/${id}`,
+                method: 'DELETE',
+            }),
+            invalidatesTags: ['Users']
         })
+
     })
 })
 
-export const { useGetUsersQuery, useAddUserMutation } = userApi
+export const { useGetUsersQuery, useAddUserMutation, useDeleteUserMutation } = userApi
